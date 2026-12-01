@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사단법인 디어레이</title>
+<meta name="description" content="사단법인 디어레이(DEAR RAY) — 동물보호·구조·치료를 통한 동물복지 향상과 생명공존 인식개선">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f3; --surface:#ffffff; --ink:#2b2622; --muted:#6f665e; --line:#e7dfd4;
+  --accent:#c2683a; --accent-ink:#ffffff; --soft:#f3e7dc; --notice:#fff4e5; --notice-line:#e8b77a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1c1916; --surface:#25211d; --ink:#efe8df; --muted:#b3a89c; --line:#3a332c;
+    --accent:#e08a5a; --accent-ink:#1c1916; --soft:#2f2823; --notice:#33281d; --notice-line:#8a6236;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1c1916; --surface:#25211d; --ink:#efe8df; --muted:#b3a89c; --line:#3a332c;
+  --accent:#e08a5a; --accent-ink:#1c1916; --soft:#2f2823; --notice:#33281d; --notice-line:#8a6236;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,sans-serif;line-height:1.7;font-size:16px}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo svg{width:34px;height:34px}
+.logo b{font-family:"Noto Serif KR",serif;font-size:19px;letter-spacing:.02em}
+.logo small{display:block;font-size:11px;color:var(--muted);letter-spacing:.18em;margin-top:-4px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px}
+nav a[aria-current="page"],nav a:hover{background:var(--soft)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit}
+@media (max-width:760px){
+  .menu-btn{display:block}
+  nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px;flex-direction:column}
+  nav.open{display:flex}
+}
+.banner{background:var(--notice);border-bottom:1px solid var(--notice-line);font-size:15px}
+.banner .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:10px 18px;border-radius:999px;font-weight:500;border:0;font:inherit;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.hero{padding:72px 0 56px}
+.hero h1{font-family:"Noto Serif KR",serif;font-size:clamp(28px,5vw,44px);line-height:1.3;margin:0 0 16px}
+.hero p{color:var(--muted);max-width:620px;margin:0 0 28px;font-size:17px}
+.hero .actions{display:flex;gap:10px;flex-wrap:wrap}
+section{padding:40px 0}
+h2{font-family:"Noto Serif KR",serif;font-size:26px;margin:0 0 20px}
+h3{font-size:18px;margin:0 0 8px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.num{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.1em}
+.page{display:none}
+.page.on{display:block}
+.board{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.board th,.board td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}
+.board th{background:var(--soft);font-weight:500}
+.board td.d{white-space:nowrap;color:var(--muted);width:120px}
+.tag{display:inline-block;font-size:12px;background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:1px 8px;margin-right:6px;vertical-align:2px}
+article.post{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+article.post h2{margin-bottom:6px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:24px}
+dl.info{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;margin:0 0 24px}
+dl.info dt{color:var(--muted)}
+dl.info dd{margin:0}
+.agenda{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:0 0 14px;background:var(--bg)}
+.agenda ul{margin:8px 0 0;padding-left:20px}
+.fill{background:var(--notice);border-bottom:1px dashed var(--notice-line);padding:0 4px}
+.note{background:var(--soft);border-radius:12px;padding:16px 18px;font-size:15px}
+.doc{background:#fff;color:#111;border:1px solid var(--line);border-radius:8px;padding:40px 44px;max-width:720px;margin:0 auto}
+.doc h1{text-align:center;letter-spacing:.6em;font-size:26px;margin:0 0 28px}
+.doc table{width:100%;border-collapse:collapse;margin:12px 0}
+.doc td,.doc th{border:1px solid #444;padding:8px 10px;font-size:14px}
+.doc .sig{margin-top:28px;text-align:right}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;color:var(--muted);font-size:14px}
+@media print{
+  header,.banner,footer,.noprint{display:none!important}
+  body{background:#fff}
+  .page{display:none!important}
+  .page.on{display:block!important}
+  .doc{border:0;padding:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home" aria-label="사단법인 디어레이 홈">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="14" fill="var(--accent)"/><path d="M9 14 L11 3 L18 10 Z M31 14 L29 3 L22 10 Z" fill="var(--accent)"/><circle cx="15" cy="21" r="2" fill="var(--bg)"/><circle cx="25" cy="21" r="2" fill="var(--bg)"/><path d="M18 27 Q20 29 22 27" stroke="var(--bg)" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+      <span><b>사단법인 디어레이</b><small>DEAR RAY</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav id="nav">
+      <a href="#about">소개</a>
+      <a href="#work">활동</a>
+      <a href="#support">후원·참여</a>
+      <a href="#notice">공지사항</a>
+    </nav>
+  </div>
+</header>
+
+<div class="banner">
+  <div class="wrap">
+    <span><span class="tag">공지</span>2026년 임시총회 소집 공고 — 12월 5일(토)</span>
+    <a class="btn" href="#notice-1">공고 보기</a>
+  </div>
+</div>
+
+<main>
+<!-- 홈 -->
+<div class="page" id="p-home">
+  <div class="wrap hero">
+    <h1>모든 생명이 함께 사는 길을<br>만들어 갑니다</h1>
+    <p>사단법인 디어레이는 동물 보호·구조·치료 활동으로 동물복지를 높이고, 생명과 함께 사는 사회를 위한 인식 개선에 힘씁니다.</p>
+    <div class="actions">
+      <a class="btn" href="#about">디어레이 소개</a>
+      <a class="btn ghost" href="#notice">공지사항</a>
+    </div>
+  </div>
+  <section class="wrap">
+    <h2>우리가 하는 일</h2>
+    <div class="grid">
+      <div class="card"><div class="num">01</div><h3>보호·구조</h3><p>유기동물, 재난동물, 학대동물을 구조하고 보호합니다.</p></div>
+      <div class="card"><div class="num">02</div><h3>연대</h3><p>국내외 동물보호단체와 함께 활동합니다.</p></div>
+      <div class="card"><div class="num">03</div><h3>공공 협력</h3><p>정부 기관과 지자체의 위촉 사업을 수행합니다.</p></div>
+      <div class="card"><div class="num">04</div><h3>행사·인식 개선</h3><p>생명공존 인식을 넓히는 행사를 기획하고 엽니다.</p></div>
+    </div>
+  </section>
+</div>
+
+<!-- 소개 -->
+<div class="page" id="p-about">
+  <section class="wrap">
+    <h2>디어레이 소개</h2>
+    <div class="card" style="margin-bottom:16px">
+      <h3>설립 목적</h3>
+      <p>동물보호, 관리, 구조, 치료 등 다양한 활동을 통해 동물복지 향상과 생명공존 인식개선을 목적으로 합니다. 여기서 '동물'은 유기동물, 재난동물, 야생동물, 학대동물 등을 포함하며, 종 차별 없는 동물권 실현을 원칙으로 합니다. <span style="white-space:nowrap">(정관 제3조)</span></p>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>법인 정보</h3><p>사단법인 디어레이(DEAR RAY)<br>2025년 6월 21일 정관 제정<br>주무관청: 경기도<br>사무소: 경기도 파주시</p></div>
+      <div class="card"><h3>사업</h3><p>동물 보호 관리 및 구조 · 국내외 동물보호단체 연대 · 정부 기관 및 지자체 위촉 사업 · 동물 관련 행사 기획 및 개최 · 목적사업을 위한 수익사업 (정관 제4조)</p></div>
+      <div class="card"><h3>회원</h3><p>설립 취지에 찬동하고 입회신청서를 낸 개인 또는 단체. 정회원은 총회에서 의결권을 갖고, 준회원은 출석·발언할 수 있습니다. (정관 제5~7조)</p></div>
+    </div>
+    <p class="note" style="margin-top:16px">대표이사: 김은희 · 정관 전문과 임원 명단은 <span class="fill">[준비 중 — 게시 여부 결정 후 첨부]</span></p>
+  </section>
+</div>
+
+<!-- 활동 -->
+<div class="page" id="p-work">
+  <section class="wrap">
+    <h2>활동</h2>
+    <p class="note"><span class="fill">[활동 소식 준비 중 — 구조·보호 사례, 사진, 행사 소식을 올릴 자리]</span></p>
+  </section>
+</div>
+
+<!-- 후원 -->
+<div class="page" id="p-support">
+  <section class="wrap">
+    <h2>후원·참여</h2>
+    <div class="grid">
+      <div class="card"><h3>정기후원</h3><p><span class="fill">[후원 계좌·방법 — 확정 후 기재]</span></p></div>
+      <div class="card"><h3>회원 가입</h3><p><span class="fill">[입회신청서 양식·회비 안내 — 운영위원회 규정 확정 후]</span></p></div>
+      <div class="card"><h3>문의</h3><p><span class="fill">[대표 연락처·이메일]</span></p></div>
+    </div>
+  </section>
+</div>
+
+<!-- 공지 목록 -->
+<div class="page" id="p-notice">
+  <section class="wrap">
+    <h2>공지사항</h2>
+    <table class="board">
+      <thead><tr><th>제목</th><th>날짜</th></tr></thead>
+      <tbody>
+        <tr><td><span class="tag">중요</span><a href="#notice-1">2026년 임시총회 소집 공고</a></td><td class="d">2026.12.02</td></tr>
+        <tr><td><a href="#proxy">[양식] 의결권 위임장</a></td><td class="d">2026.12.02</td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+
+<!-- 공지 1: 총회 소집 공고 -->
+<div class="page" id="p-notice-1">
+  <section class="wrap">
+    <article class="post">
+      <h2>2026년 임시총회 소집 공고</h2>
+      <div class="meta">사단법인 디어레이 · 2026년 12월 2일</div>
+      <p>정관 제22조에 따라 아래와 같이 임시총회를 소집합니다.</p>
+      <dl class="info">
+        <dt>일시</dt><dd>2026년 12월 5일(토) <span class="fill">[00:00]</span></dd>
+        <dt>장소</dt><dd><span class="fill">[장소 · 주소]</span></dd>
+        <dt>소집권자</dt><dd>의장 대표이사 김은희</dd>
+      </dl>
+
+      <h3>안건</h3>
+      <div class="agenda">
+        <b>제1호 의안 — 임원 변경의 건</b>
+        <ul>
+          <li>퇴임: 이사 3인 (신대경, 황윤영, 황세원)</li>
+          <li>선임: 이사 3인 — <span class="fill">[성명 / 미정이면 "총회 현장에서 회원 추천을 받아 선출"]</span></li>
+          <li>근거: 정관 제12조(임원은 총회에서 선출), 제25조 제1호</li>
+        </ul>
+      </div>
+      <div class="agenda">
+        <b>제2호 의안 — 정관 변경의 건</b>
+        <ul>
+          <li>주요 내용: 기본재산 예치 금융기관 변경(새마을금고 → 하나은행)에 따른 재산목록 정비 <span class="fill">[그 밖에 바꿀 조항]</span></li>
+          <li>개정 정관(안) 전문 · 신구 대비표: <span class="fill">[첨부 예정]</span></li>
+          <li>근거: 정관 제43조(재적회원 과반수 찬성으로 의결), 제25조 제2호</li>
+        </ul>
+      </div>
+      <div class="agenda">
+        <b>제3호 의안 — 기본재산 변경의 건</b>
+        <ul>
+          <li>기본재산 예치 계좌 변경 (금액 변동 없음)</li>
+          <li>근거: 정관 제25조 제3호</li>
+        </ul>
+      </div>
+
+      <h3 style="margin-top:24px">의결 방법</h3>
+      <ul>
+        <li>재적회원 과반수 출석으로 개의하고, 출석회원 과반수 찬성으로 의결합니다. (제24조①)</li>
+        <li>정관 변경은 재적회원 과반수의 찬성이 필요합니다. (제43조)</li>
+        <li>의결권은 정회원에게 있습니다. 준회원은 출석해 발언할 수 있습니다. (제7조)</li>
+      </ul>
+
+      <h3 style="margin-top:24px">참석이 어려우신 회원께</h3>
+      <p>총회에 참석하는 다른 회원에게 서면으로 의결권을 위임하실 수 있습니다. 위임장은 총회 시작 전까지 의장에게 제출해 주십시오. (제24조②)</p>
+      <p><a class="btn" href="#proxy">위임장 양식 열기·인쇄</a></p>
+
+      <div class="note" style="margin-top:24px">이번 소집은 정관 제22조③의 통지 기간(회의 7일 전)보다 늦게 안내드렸습니다. 양해를 구하며, 소집 기간 단축에 동의해 주시기 바랍니다.</div>
+
+      <p style="text-align:right;margin-top:28px">2026년 12월 <span class="fill">[2]</span>일<br><b>사단법인 디어레이 대표이사 김은희</b></p>
+    </article>
+  </section>
+</div>
+
+<!-- 위임장 양식 -->
+<div class="page" id="p-proxy">
+  <section class="wrap">
+    <p class="noprint" style="text-align:right"><button class="btn" onclick="window.print()">인쇄하기</button></p>
+    <div class="doc">
+      <h1>위 임 장</h1>
+      <table>
+        <tr><th rowspan="3" style="width:110px">위임인<br>(회원)</th><td style="width:90px">성명</td><td></td></tr>
+        <tr><td>생년월일</td><td></td></tr>
+        <tr><td>주소</td><td></td></tr>
+        <tr><th rowspan="2">수임인<br>(참석 회원)</th><td>성명</td><td></td></tr>
+        <tr><td>생년월일</td><td></td></tr>
+      </table>
+      <p>본인은 위 수임인에게 2026년 12월 5일 개최되는 사단법인 디어레이 임시총회에 출석하여 아래 안건에 관한 본인의 의결권을 행사할 권한을 위임합니다.</p>
+      <table>
+        <tr><th>안건</th><th style="width:60px">찬성</th><th style="width:60px">반대</th><th style="width:90px">수임인 일임</th></tr>
+        <tr><td>제1호 의안 임원 변경의 건</td><td></td><td></td><td></td></tr>
+        <tr><td>제2호 의안 정관 변경의 건</td><td></td><td></td><td></td></tr>
+        <tr><td>제3호 의안 기본재산 변경의 건</td><td></td><td></td><td></td></tr>
+      </table>
+      <p>☐ 본인은 이번 총회의 소집 통지 기간(정관 제22조③, 7일) 단축에 동의합니다.</p>
+      <div class="sig">
+        <p>2026년 12월 &nbsp;&nbsp;&nbsp;&nbsp;일</p>
+        <p>위임인 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (서명 또는 인)</p>
+      </div>
+      <p style="margin-top:28px"><b>사단법인 디어레이 의장 귀하</b></p>
+      <p style="font-size:13px">첨부: 위임인 신분증 사본 1부</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>사단법인 디어레이 (DEAR RAY)</b><br>
+    경기도 파주시 · 대표이사 김은희 · <span class="fill">[고유번호 · 연락처]</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var pages=["home","about","work","support","notice","notice-1","proxy"];
+  function show(){
+    var h=(location.hash||"#home").slice(1);
+    if(pages.indexOf(h)<0) h="home";
+    pages.forEach(function(p){document.getElementById("p-"+p).classList.toggle("on",p===h);});
+    var top=(h==="notice-1"||h==="proxy")?"notice":h;
+    document.querySelectorAll("nav a").forEach(function(a){
+      if(a.getAttribute("href")==="#"+top) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+    });
+    document.getElementById("nav").classList.remove("open");
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",show); show();
+  var b=document.querySelector(".menu-btn");
+  b.addEventListener("click",function(){var n=document.getElementById("nav");var o=n.classList.toggle("open");b.setAttribute("aria-expanded",o);});
+})();
+</script>
+</body>
+</html>
