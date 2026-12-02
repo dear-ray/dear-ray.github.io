@@ -181,6 +181,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
       <tbody>
         <tr><td><span class="tag">중요</span><a href="#notice-1">2026년 임시총회 소집 공고</a></td><td class="d">2026.12.02</td></tr>
         <tr><td><a href="#proxy">[양식] 의결권 위임장</a></td><td class="d">2026.12.02</td></tr>
+        <tr><td><a href="#nominate">[양식] 이사 후보 추천서</a></td><td class="d">2026.12.02</td></tr>
       </tbody>
     </table>
   </section>
@@ -204,7 +205,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
         <b>제1호 의안 — 임원 변경의 건</b>
         <ul>
           <li>퇴임: 이사 3인 (신대경, 황윤영, 황세원)</li>
-          <li>선임: 이사 3인 — <span class="fill">[성명 / 미정이면 "총회 현장에서 회원 추천을 받아 선출"]</span></li>
+          <li>선임: 이사 3인 — 총회 현장에서 회원 추천을 받아 선출합니다.</li>
+          <li>후보를 추천하실 회원은 총회 당일 추천해 주시거나, 미리 <a href="#nominate">이사 후보 추천서</a>를 의장에게 제출해 주십시오. 선출된 분은 취임승낙서와 신분증 사본을 제출합니다.</li>
           <li>근거: 정관 제12조(임원은 총회에서 선출), 제25조 제1호</li>
         </ul>
       </div>
@@ -272,6 +274,30 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
     </div>
   </section>
 </div>
+<!-- 이사 후보 추천서 -->
+<div class="page" id="p-nominate">
+  <section class="wrap">
+    <p class="noprint" style="text-align:right"><button class="btn" onclick="window.print()">인쇄하기</button></p>
+    <div class="doc">
+      <h1>추 천 서</h1>
+      <p style="text-align:center;margin-top:-18px">이사 후보</p>
+      <p>사단법인 디어레이 정관 제12조에 따른 이사 선출과 관련하여 아래 사람을 이사 후보로 추천합니다.</p>
+      <table>
+        <tr><th rowspan="5" style="width:110px">피추천인</th><td style="width:90px">성명</td><td></td></tr>
+        <tr><td>생년월일</td><td></td></tr>
+        <tr><td>연락처</td><td></td></tr>
+        <tr><td>주요 약력</td><td style="height:70px"></td></tr>
+        <tr><td>추천 사유</td><td style="height:70px"></td></tr>
+      </table>
+      <p>☐ 피추천인은 다른 임원과 민법 제777조의 친족 관계가 없습니다. (또는 정관 제14조의 범위 안입니다)</p>
+      <div class="sig">
+        <p>2026년 12월 &nbsp;&nbsp;&nbsp;&nbsp;일</p>
+        <p>추천인(회원) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (서명 또는 인)</p>
+      </div>
+      <p style="margin-top:28px"><b>사단법인 디어레이 의장 귀하</b></p>
+    </div>
+  </section>
+</div>
 </main>
 
 <footer>
@@ -283,12 +309,12 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
 
 <script>
 (function(){
-  var pages=["home","about","work","support","notice","notice-1","proxy"];
+  var pages=["home","about","work","support","notice","notice-1","proxy","nominate"];
   function show(){
     var h=(location.hash||"#home").slice(1);
     if(pages.indexOf(h)<0) h="home";
     pages.forEach(function(p){document.getElementById("p-"+p).classList.toggle("on",p===h);});
-    var top=(h==="notice-1"||h==="proxy")?"notice":h;
+    var top=(h==="notice-1"||h==="proxy"||h==="nominate")?"notice":h;
     document.querySelectorAll("nav a").forEach(function(a){
       if(a.getAttribute("href")==="#"+top) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
     });
