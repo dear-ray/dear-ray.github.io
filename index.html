@@ -56,6 +56,9 @@ h3{font-size:18px;margin:0 0 8px}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
 .card p{margin:0;color:var(--muted);font-size:15px}
+.big{font-family:"Noto Serif KR",serif;font-size:32px;color:var(--accent);margin-bottom:4px}
+.src{color:var(--muted);font-size:13px;margin:12px 0 0}
+.card a,.src a,.note a{color:var(--accent)}
 .num{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.1em}
 .page{display:none}
 .page.on{display:block}
@@ -125,6 +128,14 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
     </div>
   </div>
   <section class="wrap">
+    <div class="grid stats">
+      <div class="card"><div class="big">200여</div><p>파주 보호소에서 함께 사는 고양이</p></div>
+      <div class="card"><div class="big">60여</div><p>매일 약을 먹으며 치료 중인 아이들</p></div>
+      <div class="card"><div class="big">연 2회</div><p>보호소 운영을 돕는 상·하반기 바자회</p></div>
+    </div>
+    <p class="src">2026년 12월 인스타그램 <a href="https://www.instagram.com/ray_at_home/" target="_blank" rel="noopener">@ray_at_home</a> 게시 기준</p>
+  </section>
+  <section class="wrap">
     <h2>우리가 하는 일</h2>
     <div class="grid">
       <div class="card"><div class="num">01</div><h3>보호·구조</h3><p>유기동물, 재난동물, 학대동물을 구조하고 보호합니다.</p></div>
@@ -143,12 +154,16 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
       <h3>설립 목적</h3>
       <p>동물보호, 관리, 구조, 치료 등 다양한 활동을 통해 동물복지 향상과 생명공존 인식개선을 목적으로 합니다. 여기서 '동물'은 유기동물, 재난동물, 야생동물, 학대동물 등을 포함하며, 종 차별 없는 동물권 실현을 원칙으로 합니다. <span style="white-space:nowrap">(정관 제3조)</span></p>
     </div>
+    <div class="card" style="margin-bottom:16px">
+      <h3>걸어온 길</h3>
+      <p>디어레이는 '레이앳홈'이라는 이름으로 길 위의 고양이를 구조해 온 파주의 보호소에서 시작했습니다. 학대·사고·질병으로 다친 아이들을 데려와 치료하고, 가족을 찾아 주는 일을 해 왔습니다. 2025년 사단법인으로 새로 출발했습니다.</p>
+    </div>
     <div class="grid">
       <div class="card"><h3>법인 정보</h3><p>사단법인 디어레이(DEAR RAY)<br>2025년 6월 21일 정관 제정<br>주무관청: 경기도<br>사무소: 경기도 파주시 문발로 207</p></div>
       <div class="card"><h3>사업</h3><p>동물 보호 관리 및 구조 · 국내외 동물보호단체 연대 · 정부 기관 및 지자체 위촉 사업 · 동물 관련 행사 기획 및 개최 · 목적사업을 위한 수익사업 (정관 제4조)</p></div>
       <div class="card"><h3>회원</h3><p>설립 취지에 찬동하고 입회신청서를 낸 개인 또는 단체. 정회원은 총회에서 의결권을 갖고, 준회원은 출석·발언할 수 있습니다. (정관 제5~7조)</p></div>
     </div>
-    <p class="note" style="margin-top:16px">대표이사: 김은희 · 정관 전문과 임원 명단은 준비 중입니다.</p>
+    <p class="note" style="margin-top:16px">대표이사: 김은희 · 인스타그램 <a href="https://www.instagram.com/ray_at_home/" target="_blank" rel="noopener">@ray_at_home</a> · 정관 전문과 임원 명단은 준비 중입니다.</p>
   </section>
 </div>
 
@@ -156,7 +171,14 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
 <div class="page" id="p-work">
   <section class="wrap">
     <h2>활동</h2>
-    <p class="note">활동 소식은 준비 중입니다.</p>
+    <div class="grid">
+      <div class="card"><div class="num">구조·치료</div><h3>다친 아이들을 데려옵니다</h3><p>학대로 다리를 잃은 아이, 교통사고로 뒷다리가 마비된 아이, 뱀에 물려 살아 돌아온 아기 고양이까지. 시 보호소와 재개발 지역 등에서 위기에 놓인 고양이를 구조해 치료합니다.</p></div>
+      <div class="card"><div class="num">돌봄</div><h3>평생을 함께 돌봅니다</h3><p>하루 두 번 약을 먹이고 수액을 놓고, 밥 양과 대소변을 살핍니다. 장애가 있거나 나이 든 아이들도 보호소에서 끝까지 돌봅니다.</p></div>
+      <div class="card"><div class="num">입양</div><h3>가족을 찾아 줍니다</h3><p>접종·구충·중성화를 마친 아이들의 입양을 돕습니다. "사지 말고 입양해 주세요." 입양 문의는 <a href="https://www.instagram.com/dear_ray_kids/" target="_blank" rel="noopener">@dear_ray_kids</a>로 해 주세요.</p></div>
+      <div class="card"><div class="num">바자회·행사</div><h3>보호소 문을 엽니다</h3><p>상반기와 하반기에 한 번씩 보호소에서 바자회를 열어 고양이들을 직접 만날 수 있게 합니다. 수익은 구조 동물 치료와 보호 환경 개선에 쓰입니다.</p></div>
+      <div class="card"><div class="num">인식 개선</div><h3>동물은 물건이 아닙니다</h3><p>동물학대 강력 처벌과 생명 존중을 알리는 목소리를 냅니다.</p></div>
+    </div>
+    <p class="src">활동 소식은 인스타그램 <a href="https://www.instagram.com/ray_at_home/" target="_blank" rel="noopener">@ray_at_home</a>에서 매일 전하고 있습니다.</p>
   </section>
 </div>
 
@@ -165,9 +187,11 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 40px;colo
   <section class="wrap">
     <h2>후원·참여</h2>
     <div class="grid">
-      <div class="card"><h3>정기후원</h3><p>후원 방법은 준비 중입니다.</p></div>
+      <div class="card"><h3>정기후원</h3><p>정기후원 신청은 인스타그램 <a href="https://www.instagram.com/ray_at_home/" target="_blank" rel="noopener">@ray_at_home</a> 프로필 링크에서 하실 수 있습니다.</p></div>
+      <div class="card"><h3>물품 후원</h3><p>사료·영양식 등 물품은 아래 주소로 보내 주세요.<br>경기도 파주시 문발로 207 디어레이</p></div>
+      <div class="card"><h3>입양</h3><p>입양 문의는 <a href="https://www.instagram.com/dear_ray_kids/" target="_blank" rel="noopener">@dear_ray_kids</a>로 해 주세요. 입양은 신중하게, 책임은 끝까지.</p></div>
       <div class="card"><h3>회원 가입</h3><p>입회 안내는 준비 중입니다.</p></div>
-      <div class="card"><h3>문의</h3><p>경기도 파주시 문발로 207</p></div>
+      <div class="card"><h3>문의</h3><p>경기도 파주시 문발로 207<br>인스타그램 <a href="https://www.instagram.com/ray_at_home/" target="_blank" rel="noopener">@ray_at_home</a> 메시지</p></div>
     </div>
   </section>
 </div>
