@@ -190,7 +190,7 @@ h3{font-size:19px;font-weight:700;letter-spacing:-.02em;margin:0 0 8px}
 .board a:hover{color:var(--brand)}
 article.post{max-width:820px;margin:0 auto}
 article.post h2{margin-bottom:6px}
-article.post a{color:var(--brand)}
+article.post a:not(.btn){color:var(--brand)}
 .meta{color:var(--muted);font-size:14px;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--line)}
 dl.info{display:grid;grid-template-columns:110px 1fr;gap:10px 16px;margin:0 0 28px;background:var(--gray);border-radius:12px;padding:20px 22px}
 dl.info dt{color:var(--muted);font-weight:600}
@@ -340,8 +340,8 @@ footer a{color:var(--on-dark)}
       <div>
         <div class="head-row" style="margin-bottom:16px"><h2 style="margin:0">공지사항</h2><a class="more" href="#notice">전체 보기 →</a></div>
         <ul class="list">
-          <li><a href="#notice-1"><span class="t"><span class="tag">중요</span>2026년 임시총회 소집 공고</span><span class="d">2026.12.02</span></a></li>
-          <li><a href="#proxy"><span class="t">[양식] 의결권 위임장</span><span class="d">2026.12.02</span></a></li>
+          <li><a href="#notice-1"><span class="t"><span class="tag">중요</span>2026년 총회 소집 공고 (일정 변경: 12월 15일)</span><span class="d">2026.12.15</span></a></li>
+          <li><a href="#proxy"><span class="t">[양식] 의결권 위임장</span><span class="d">2026.12.15</span></a></li>
           <li><a href="#nominate"><span class="t">[양식] 이사 후보 추천서</span><span class="d">2026.12.02</span></a></li>
         </ul>
       </div>
@@ -406,7 +406,7 @@ footer a{color:var(--on-dark)}
             <li><b>2025. 08. 06</b>사단법인 디어레이 설립등기</li>
             <li><b>2026. 04</b>벚꽃 바자회 (파주 보호소)</li>
             <li><b>2026. 10</b>할로윈 바자회 (파주 보호소)</li>
-            <li><b>2026. 12</b>임시총회</li>
+            <li><b>2026. 12</b>총회 (임원 변경 · 정관 변경)</li>
           </ul>
         </div>
         <div>
@@ -500,8 +500,8 @@ footer a{color:var(--on-dark)}
       <table class="board">
         <thead><tr><th>제목</th><th>날짜</th></tr></thead>
         <tbody>
-          <tr><td><span class="tag">중요</span><a href="#notice-1">2026년 임시총회 소집 공고</a></td><td class="d">2026.12.02</td></tr>
-          <tr><td><a href="#proxy">[양식] 의결권 위임장</a></td><td class="d">2026.12.02</td></tr>
+          <tr><td><span class="tag">중요</span><a href="#notice-1">2026년 총회 소집 공고 (일정 변경: 12월 15일)</a></td><td class="d">2026.12.15</td></tr>
+          <tr><td><a href="#proxy">[양식] 의결권 위임장</a></td><td class="d">2026.12.15</td></tr>
           <tr><td><a href="#nominate">[양식] 이사 후보 추천서</a></td><td class="d">2026.12.02</td></tr>
         </tbody>
       </table>
@@ -513,11 +513,12 @@ footer a{color:var(--on-dark)}
 <div class="page" id="p-notice-1">
   <section class="wrap">
     <article class="post">
-      <h2>2026년 임시총회 소집 공고</h2>
-      <div class="meta">사단법인 디어레이 · 2026년 12월 2일</div>
-      <p>정관 제22조에 따라 아래와 같이 임시총회를 소집합니다.</p>
+      <h2>2026년 총회 소집 공고 (일정 변경)</h2>
+      <div class="meta">사단법인 디어레이 · 2026년 12월 15일</div>
+      <div class="note" style="margin-bottom:20px">12월 5일(토)로 안내드렸던 총회는 열리지 않았으며, 같은 안건으로 <b>12월 15일(화)</b>에 개최합니다.</div>
+      <p>정관 제22조에 따라 아래와 같이 총회를 소집합니다.</p>
       <dl class="info">
-        <dt>일시</dt><dd>2026년 12월 5일(토) <span class="fill">[00:00]</span></dd>
+        <dt>일시</dt><dd>2026년 12월 15일(화) <span class="fill">[00:00]</span></dd>
         <dt>장소</dt><dd>경기도 파주시 문발로 207 (사단법인 디어레이 사무소)</dd>
         <dt>소집권자</dt><dd>의장 대표이사 김은희</dd>
       </dl>
@@ -535,8 +536,16 @@ footer a{color:var(--on-dark)}
       <div class="agenda">
         <b>제2호 의안 — 정관 변경의 건</b>
         <ul>
-          <li>주요 내용: 기본재산 예치 금융기관 변경(새마을금고 → 하나은행)에 따른 재산목록 정비 <span class="fill">[그 밖에 바꿀 조항]</span></li>
-          <li>개정 정관(안) 전문 · 신구 대비표: <span class="fill">[첨부 예정]</span></li>
+          <li>주요 내용: 정관 별지 재산목록의 기본재산 예치 금융기관 변경 (새마을금고 → 하나은행). 새마을금고에서 단체 통장 개설이 되지 않아 하나은행에 예치하고 있는 실제에 맞춥니다.</li>
+          <li>신·구 대비
+            <table class="ftable" style="margin:10px 0">
+              <thead><tr><th>조항</th><th>현행</th><th>개정(안)</th></tr></thead>
+              <tbody>
+                <tr><td>별지 재산목록 · 기본재산(현금 26,114,000원)</td><td>새마을금고 예치</td><td>하나은행 예치</td></tr>
+                <tr><td>부칙</td><td>—</td><td>이 정관은 주무관청의 허가를 받은 날부터 시행한다.</td></tr>
+              </tbody>
+            </table>
+          </li>
           <li>근거: 정관 제43조(재적회원 과반수 찬성으로 의결), 제25조 제2호</li>
         </ul>
       </div>
@@ -559,9 +568,9 @@ footer a{color:var(--on-dark)}
       <p>총회에 참석하는 다른 회원에게 서면으로 의결권을 위임하실 수 있습니다. 위임장은 총회 시작 전까지 의장에게 제출해 주십시오. (제24조②)</p>
       <p><a class="btn" href="#proxy">위임장 양식 열기·인쇄</a></p>
 
-      <div class="note" style="margin-top:24px">이번 소집은 정관 제22조③의 통지 기간(회의 7일 전)보다 늦게 안내드렸습니다. 양해를 구하며, 소집 기간 단축에 동의해 주시기 바랍니다.</div>
+      <div class="note" style="margin-top:24px">이번 소집은 정관 제22조③의 통지 기간(회의 7일 전)보다 늦게 안내드렸습니다. 양해를 구하며, 소집 기간 단축에 동의해 주시기 바랍니다. 위임장 양식에도 동의란이 있습니다.</div>
 
-      <p style="text-align:right;margin-top:28px">2026년 12월 <span class="fill">[2]</span>일<br><b>사단법인 디어레이 대표이사 김은희</b></p>
+      <p style="text-align:right;margin-top:28px">2026년 12월 15일<br><b>사단법인 디어레이 대표이사 김은희</b></p>
     </article>
   </section>
 </div>
@@ -579,7 +588,7 @@ footer a{color:var(--on-dark)}
         <tr><th rowspan="2">수임인<br>(참석 회원)</th><td>성명</td><td></td></tr>
         <tr><td>생년월일</td><td></td></tr>
       </table>
-      <p>본인은 위 수임인에게 2026년 12월 5일 개최되는 사단법인 디어레이 임시총회에 출석하여 아래 안건에 관한 본인의 의결권을 행사할 권한을 위임합니다.</p>
+      <p>본인은 위 수임인에게 2026년 12월 15일 개최되는 사단법인 디어레이 총회에 출석하여 아래 안건에 관한 본인의 의결권을 행사할 권한을 위임합니다.</p>
       <table>
         <tr><th>안건</th><th style="width:60px">찬성</th><th style="width:60px">반대</th><th style="width:90px">수임인 일임</th></tr>
         <tr><td>제1호 의안 임원 변경의 건</td><td></td><td></td><td></td></tr>
