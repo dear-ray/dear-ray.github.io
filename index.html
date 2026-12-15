@@ -239,6 +239,10 @@ footer a{color:var(--on-dark)}
   .page.on{display:block!important}
   .doc{border:0;padding:0}
 }
+.greet{display:grid;grid-template-columns:minmax(0,280px) 1fr;gap:28px;align-items:start}
+.greet img{width:100%;border-radius:12px;display:block}
+.greet p{margin:0 0 12px}
+@media(max-width:720px){.greet{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -385,8 +389,17 @@ footer a{color:var(--on-dark)}
       </div>
       <div class="card" style="margin-bottom:16px">
         <div class="num">대표이사 인사말</div>
-        <p style="font-size:16px">대표이사 인사말은 준비 중입니다.</p>
-        <p style="margin-top:12px;text-align:right;color:var(--ink)"><b>사단법인 디어레이 대표이사 김은희</b></p>
+        <div class="greet">
+          <figure style="margin:0"><img src="img/award.jpg" alt="2026 대한민국 반려동물 문화대상에서 수상 소감을 말하는 김은희 대표이사" loading="lazy"><figcaption class="cap">2026 대한민국 반려동물 문화대상 수상 소감 (2026. 11. 26.)</figcaption></figure>
+          <div style="font-size:16px;color:var(--ink)">
+            <p>안녕하세요, 사단법인 디어레이 대표이사 김은희입니다.</p>
+            <p>저는 '반려동물'이라는 말을 참 좋아합니다. 예전에는 '애완동물'이라고 불렀습니다. 갖고 노는 장난감처럼 여기던 말이었지요. 이제는 반려동물, 반려가족이라고 부릅니다. 반려는 곧 생명이라는 뜻입니다.</p>
+            <p>그러나 우리 법은 아직 동물을 생명이 아닌 물건으로 봅니다. 동물이 법 안에서도 생명으로 존중받는 나라가 되기를 바랍니다.</p>
+            <p>디어레이는 길 위에서 다친 아이들이 다시 살아갈 수 있도록 구조하고 돌보며, 평생 가족을 만나도록 돕고 있습니다.</p>
+            <p>2026년 대한민국 반려동물 문화대상에서 건국대학교 이사장상을 받는 영광을 누렸습니다. 늘 함께해 주시는 모든 분께 진심으로 감사드립니다.</p>
+            <p style="margin-top:16px;text-align:right"><b>사단법인 디어레이 대표이사 김은희</b></p>
+          </div>
+        </div>
       </div>
       <div class="card" style="margin-bottom:16px">
         <div class="num">설립 목적 · 정관 제3조</div>
@@ -406,6 +419,7 @@ footer a{color:var(--on-dark)}
             <li><b>2025. 08. 06</b>사단법인 디어레이 설립등기</li>
             <li><b>2026. 04</b>벚꽃 바자회 (파주 보호소)</li>
             <li><b>2026. 10</b>할로윈 바자회 (파주 보호소)</li>
+            <li><b>2026. 11</b>2026 대한민국 반려동물 문화대상 건국대학교 이사장상 수상 (대표이사 김은희)</li>
             <li><b>2026. 12</b>총회 (임원 변경 · 정관 변경)</li>
           </ul>
         </div>
